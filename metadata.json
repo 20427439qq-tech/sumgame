@@ -1,0 +1,5 @@
+{
+  "name": "SumStack Puzzle",
+  "description": "A math-based puzzle game where you select numbers to reach a target sum and prevent the stack from reaching the top.",
+  "requestFramePermissions": []
+}

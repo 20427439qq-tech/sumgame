@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif SC", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-felt: #0a4d26;
+  --color-felt-dark: #073a1c;
+  --color-gold: #d4af37;
+  --color-gold-light: #f9e29c;
+  --color-wood: #3d2b1f;
+}
+
+.casino-gradient {
+  background: radial-gradient(circle at center, var(--color-felt) 0%, var(--color-felt-dark) 100%);
+}
+
+.gold-border {
+  border: 2px solid var(--color-gold);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+.chip-shadow {
+  box-shadow: 0 4px 0 rgba(0,0,0,0.3);
+}
